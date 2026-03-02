@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f172a, #1e3a8a);
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  flex: 1;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.right {
+  width: 350px;
+  background: #0f172a;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.ball {
+  font-size: 120px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+.upgrade {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: gold;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.upgrade:hover {
+  background: orange;
+}
